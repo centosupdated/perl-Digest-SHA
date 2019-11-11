@@ -10,7 +10,7 @@
 Name:           perl-Digest-SHA
 Epoch:          1
 Version:        6.02
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        Perl extension for SHA-1/224/256/384/512
 License:        GPL+ or Artistic
 URL:            http://search.cpan.org/dist/Digest-SHA/
@@ -97,6 +97,9 @@ make test
 %{_mandir}/man3/Digest::SHA.3*
 
 %changelog
+* Fri Mar 29 2019 Jitka Plesnikova <jplesnik@redhat.com> - 1:6.02-2
+- Rebuild with enable hardening (bug #1636329)
+
 * Mon Apr 23 2018 Paul Howarth <paul@city-fan.org> - 1:6.02-1
 - 6.02 bump
 
